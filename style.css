@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #83C5BE;
+    text-align: center;
+    color: #EDF6F9;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 4.8vmin;
+    margin-top: 7vmin;
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    background-color: #FFDDD2;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+    font-size: 8vmin;
+    color: #E29578;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #6B8FB3;
+    color: #EDF6F9;
+    border-radius: 1rem;
+    border: none;
+}
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #6B8FB3;
+    color: #EDF6F9;
+    border-radius: 1rem;
+    border: none;
+}
+
+#msg{
+    color: #A78EB3;
+    font-size: 5vmin;
+    -webkit-text-stroke: 0.5px black;
+}
+
+.winnermsg{
+    margin: 5vmin;
+    height: 5vmin;
+}
+
+.hide{
+    display: none;
+}
+
+#reset-btn:hover,
+#new-btn:hover {
+    background-color: #F3A690;
+    color: #FFF5F0;
+    cursor: pointer;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 3.5vmin;
+        margin-top: 4vmin;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        margin-bottom: 5vmin; 
+    }
+
+    .container {
+        height: auto;
+        margin-bottom: 2rem;
+    }
+
+    .game {
+        width: 80vmin;
+        height: 80vmin; 
+        gap: 2vmin;
+    }
+
+    .box {
+        width: 24vmin;
+        height: 24vmin;
+        font-size: 9vmin;
+    }
+
+    #reset-btn,
+    #new-btn {
+        font-size: 1rem;
+        padding: 0.8rem 1.2rem;
+        margin: 0.3rem;
+    }
+}
